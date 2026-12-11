@@ -1,15 +1,15 @@
 class KunPeng < Formula
   desc "An ultra-fast, low-memory footprint and accurate taxonomy classifier for all"
   homepage "https://github.com/eric9n/Kun-peng"
-  version "v0.8.0"
+  version "v0.8.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eric9n/Kun-peng/releases/download/v0.8.0/kun_peng-v0.8.0-x86_64-apple-darwin"
-      sha256 "2c7e9f530c32157e53556d2bc0d7dad8c4e9c760b7b9199032f3fc756c29cd8d"
+      url "https://github.com/eric9n/Kun-peng/releases/download/v0.8.1/kun_peng-v0.8.1-x86_64-apple-darwin"
+      sha256 "7dab457cc990df925c9e5b8735193f901a35e42ae64414dcdc9f0885a1116cea"
     else
-      url "https://github.com/eric9n/Kun-peng/releases/download/v0.8.0/kun_peng-v0.8.0-aarch64-apple-darwin"
-      sha256 "fe8524f05a6eeed180510f00922a7733f2e451772ba22d61d95842900d598eb7"
+      url "https://github.com/eric9n/Kun-peng/releases/download/v0.8.1/kun_peng-v0.8.1-aarch64-apple-darwin"
+      sha256 "d60122f35123abae9f6ff98c43c1a39cdcf2fcb7b3612bf1c581737123ced728"
     end
   end
 
